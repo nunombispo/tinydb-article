@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinydb-task-manager"
+version = "0.1.0"
+description = "A CLI task manager built with TinyDB, Typer, and Rich"
+requires-python = ">=3.10"
+dependencies = [
+    "tinydb>=4.8",
+    "typer>=0.12",
+    "rich>=13",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "pytest-cov>=5",
+]
+
+[project.scripts]
+tasks = "cli:app"
+
+[tool.setuptools]
+py-modules = ["cli", "db", "display", "models"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+/.pytest_cache
+/.venv
+/__pycache__
+/tinydb_task_manager.egg-info
